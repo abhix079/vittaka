@@ -1,0 +1,167 @@
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(to bottom right, #f9fafe, #ffffff);
+}
+
+.mainContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.navContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 10px 0;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.navItems {
+  display: flex;
+  gap: 25px;
+  color: #333;
+}
+
+.loginBtn {
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  color: #333;
+  transition: 0.3s;
+}
+
+.loginBtn:hover {
+  color: #4f46e5;
+}
+
+
+.cardContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40px;
+ 
+}
+
+.searchBox {
+ 
+width: 57.8%;
+  padding: 12px 15px;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  border: 1px solid #dcdcdc;
+  font-size: 16px;
+  outline: none;
+ 
+}
+
+.searchContent {
+  display: flex;
+  width: 60%;
+  background: white;
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  min-height: 350px;
+}
+
+.listPanel {
+  width: 45%;
+  border-right: 1px solid #eee;
+  overflow-y: auto;
+}
+
+.listItem {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.listItem img {
+  width: 35px;
+  height: 25px;
+  object-fit: cover;
+  border-radius: 3px;
+  margin-right: 10px;
+}
+
+.listItem:hover {
+  background: #f3f4f6;
+}
+
+.listItem.active {
+  background: #eef2ff;
+ 
+}
+
+.noResult {
+  text-align: center;
+  color: #999;
+  margin-top: 20px;
+}
+
+.detailPanel {
+  width: 55%;
+  text-align: center;
+  padding: 25px;
+}
+
+.flagImg {
+  width: 90px;
+  height: 60px;
+  border-radius: 6px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.role {
+  color: #777;
+  font-size: 14px;
+  margin-top: -5px;
+}
+
+.info {
+  text-align: left;
+  margin-top: 15px;
+  line-height: 1.8;
+  color: #444;
+}
+
+.info a {
+  color: #4f46e5;
+  text-decoration: none;
+}
+
+.viewBtn {
+  margin-top: 20px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.viewBtn:hover {
+  background: #4338ca;
+}
+
+.placeholder {
+  color: #aaa;
+  margin-top: 100px;
+  font-size: 15px;
+}
